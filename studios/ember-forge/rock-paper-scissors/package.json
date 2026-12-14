@@ -14,7 +14,7 @@
     "@ember-forge/kiln": "1.0.0"
   },
   "devDependencies": {
-    "@fontsource/lilita-one": "^5.2.0",
-    "@fontsource/atkinson-hyperlegible": "^5.2.0"
+    "@fontsource/lilita-one": "^5.3.1",
+    "@fontsource/atkinson-hyperlegible": "^5.3.1"
   }
 }
