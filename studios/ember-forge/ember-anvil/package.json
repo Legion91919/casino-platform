@@ -14,7 +14,7 @@
     "@ember-forge/kiln": "1.0.0"
   },
   "devDependencies": {
-    "@fontsource/big-shoulders-display": "^5.2.0",
-    "@fontsource/atkinson-hyperlegible": "^5.2.0"
+    "@fontsource/big-shoulders-display": "^5.3.1",
+    "@fontsource/atkinson-hyperlegible": "^5.3.1"
   }
 }
